@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test Article — The Quiet Art of Reading Slowly</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 120px;
+        font:
+          17px/1.75 -apple-system,
+          "Segoe UI",
+          Georgia,
+          serif;
+        color: #23282f;
+        background: #fcfcfd;
+      }
+      h1 {
+        font-size: 34px;
+        line-height: 1.25;
+        letter-spacing: -0.02em;
+        margin-bottom: 10px;
+      }
+      h2 {
+        font-size: 22px;
+        margin: 40px 0 12px;
+      }
+      .byline {
+        color: #8a93a6;
+        font-size: 14px;
+        margin-bottom: 36px;
+      }
+      p {
+        margin: 0 0 20px;
+      }
+      blockquote {
+        margin: 28px 0;
+        padding: 4px 0 4px 20px;
+        border-left: 3px solid #dfe4ee;
+        color: #4a5468;
+        font-style: italic;
+      }
+      ul {
+        margin: 0 0 20px;
+        padding-left: 22px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 24px 0;
+        font-size: 15px;
+      }
+      th,
+      td {
+        border: 1px solid #e3e8f2;
+        padding: 8px 12px;
+        text-align: left;
+      }
+      th {
+        background: #f4f6fb;
+        font-weight: 600;
+      }
+      pre {
+        background: #22262f;
+        color: #e6eaf2;
+        padding: 16px 18px;
+        border-radius: 10px;
+        overflow: auto;
+        font-size: 13px;
+        line-height: 1.6;
+      }
+      code {
+        font-family: ui-monospace, Menlo, monospace;
+      }
+      .note {
+        font-size: 14px;
+        color: #8a93a6;
+        border-top: 1px solid #e8ecf3;
+        padding-top: 18px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Quiet Art of Reading Slowly</h1>
+    <div class="byline">A test article for the bilingual reader extension</div>
+
+    <p>
+      There is a particular kind of <strong>serendipity</strong> that only happens when you read
+      slowly. You are not looking for anything in particular, and then a sentence stops you. It is
+      not the most important sentence in the paragraph, and it is not the one the author spent the
+      most time polishing. It is simply the one that arrives at the right moment, carrying an idea
+      you did not know you needed.
+    </p>
+
+    <p>
+      Speed is <strong>ubiquitous</strong> in modern reading. We skim, we scroll, we jump between
+      tabs, and we congratulate ourselves on how much we have covered. But coverage is not
+      comprehension, and familiarity is not understanding. The feeling that you have read something
+      is not the same as the knowledge of what it said.
+    </p>
+
+    <h2>Why the original has to stay visible</h2>
+
+    <p>
+      A translation is a <strong>painstaking</strong> reconstruction, not a transparent window. Every
+      sentence has to be rebuilt in a language whose habits are different, and something is always
+      lost in the rebuilding: a rhythm, a pun, the exact weight of a word. The losses are usually
+      small, but they accumulate, and a reader who only sees the translation has no way to notice
+      them.
+    </p>
+
+    <blockquote>
+      A clumsy sentence can be repaired by a careful reader. A beautiful falsehood cannot.
+    </blockquote>
+
+    <p>
+      This is why every serious reading tool keeps the source text on the page. The translation sits
+      beside it, not above it. You read the original, glance at the translation when a clause
+      confuses you, and then return to the original with a better guess. The <strong>nuance</strong>
+      lives in that back-and-forth.
+    </p>
+
+    <h2>What slow readers actually do</h2>
+
+    <ul>
+      <li>They stop at words they cannot define, instead of sliding past them.</li>
+      <li>They notice when a sentence is doing two things at once.</li>
+      <li>They re-read the paragraph after finishing the page, and find it different.</li>
+      <li>They keep a list of words that <strong>ephemeral</strong> reading would have erased.</li>
+    </ul>
+
+    <h2>A small comparison</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Reading mode</th>
+          <th>What you gain</th>
+          <th>What you lose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Skimming for gist</td>
+          <td>Speed, a rough map of the argument</td>
+          <td>The texture of the prose, the exact claims</td>
+        </tr>
+        <tr>
+          <td>Slow reading with translation</td>
+          <td>Precision, vocabulary, a durable memory</td>
+          <td>Time, and the illusion of having read widely</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Code should be left alone</h2>
+
+    <p>
+      The block below must never be translated by the extension. It is a useful check: if you see a
+      blue translation box under it, the block collector is too greedy.
+    </p>
+
+    <pre><code>function translate(text, lang) {
+  return fetch("/chat/completions", {
+    method: "POST",
+    body: JSON.stringify({ text, lang })
+  });
+}</code></pre>
+
+    <h2>Short paragraphs</h2>
+
+    <p>Good writing rewards patience.</p>
+
+    <p>
+      The end of an essay is not a summary of what came before. It is a place where the reader is
+      invited to continue thinking, alone, after the page is closed.
+    </p>
+
+    <div class="note">
+      Test page for the bilingual reader extension. Words to try selecting:
+      serendipity, ubiquitous, painstaking, nuance, ephemeral.
+    </div>
+  </body>
+</html>

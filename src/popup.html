@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>双语阅读助手</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="hd">
+      <div class="brand">
+        <span class="logo">译</span>
+        <div>
+          <div class="name">双语阅读助手</div>
+          <div class="sub">原文对照 · 划词即译 · 生词本</div>
+        </div>
+      </div>
+      <label class="switch" title="开启 / 停用">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <main>
+      <section class="actions">
+        <button class="act primary" id="btn-page">
+          <span class="act-ico">⇄</span>
+          <span class="act-main">整页中英对照</span>
+          <kbd>Alt+T</kbd>
+        </button>
+        <button class="act" id="btn-select">
+          <span class="act-ico">Aa</span>
+          <span class="act-main">翻译当前选中</span>
+          <kbd>Alt+S</kbd>
+        </button>
+      </section>
+
+      <section class="wordbook" id="wb-row">
+        <div class="wb-info">
+          <div class="wb-num" id="wb-num">0</div>
+          <div class="wb-label">生词本</div>
+        </div>
+        <div class="wb-actions">
+          <button class="ghost" id="btn-review">复习</button>
+          <button class="ghost" id="btn-wordbook">打开</button>
+        </div>
+      </section>
+
+      <section class="settings">
+        <div class="field">
+          <label for="apiKey">DeepSeek API Key</label>
+          <div class="key-row">
+            <input
+              id="apiKey"
+              type="password"
+              placeholder="sk-..."
+              spellcheck="false"
+              autocomplete="off"
+            />
+            <button class="icon-btn" id="btn-eye" title="显示 / 隐藏">👁</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="model">模型</label>
+            <select id="model">
+              <option value="deepseek-flash">deepseek-flash</option>
+              <option value="deepseek-v4-pro">deepseek-v4-pro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lang">译为</label>
+            <select id="lang">
+              <option>简体中文</option>
+              <option>繁體中文</option>
+              <option>日本語</option>
+              <option>한국어</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="autoSelect" />
+          <span>选中文字后自动弹出翻译</span>
+        </label>
+      </section>
+
+      <div class="status" id="status">
+        <span class="dot" id="status-dot"></span>
+        <span id="status-text">正在读取设置…</span>
+      </div>
+    </main>
+
+    <footer class="ft">
+      <span>译文由 DeepSeek 生成</span>
+      <button class="link" id="btn-save">保存设置</button>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

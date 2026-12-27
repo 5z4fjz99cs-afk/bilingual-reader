@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>生词本 · 双语阅读助手</title>
+    <link rel="stylesheet" href="wordbook.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap top-inner">
+        <div class="title">
+          <span class="logo">译</span>
+          <h1>生词本</h1>
+          <span class="badge" id="count">0</span>
+        </div>
+        <div class="tools">
+          <input id="search" type="search" placeholder="搜索单词或释义…" autocomplete="off" />
+          <select id="sort" title="排序">
+            <option value="new">最新添加</option>
+            <option value="old">最早添加</option>
+            <option value="az">字母 A → Z</option>
+            <option value="review">待复习优先</option>
+          </select>
+          <button class="btn primary" id="btn-review">开始复习</button>
+          <button class="btn" id="btn-export">导出 CSV</button>
+          <button class="btn danger" id="btn-clear">清空</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="stats" id="stats"></div>
+      <div class="list" id="list"></div>
+      <div class="empty" id="empty" hidden>
+        <div class="empty-ico">Aa</div>
+        <p>还没有收藏的生词</p>
+        <p class="hint">在网页上划选英文单词，点卡片里的 ☆ 就能存进来</p>
+      </div>
+    </main>
+
+    <!-- 复习闪卡 -->
+    <div class="review" id="review-view" hidden>
+      <div class="review-inner">
+        <div class="review-top">
+          <span id="rv-progress">1 / 1</span>
+          <button class="btn ghost" id="rv-close">退出复习</button>
+        </div>
+
+        <div class="flash" id="flash">
+          <div class="flash-word" id="rv-word">word</div>
+          <div class="flash-phon" id="rv-phon"></div>
+          <div class="flash-hint">先在心里回想意思，再点「显示答案」</div>
+        </div>
+
+        <div class="answer" id="rv-answer" hidden>
+          <div class="ans-pos" id="rv-pos"></div>
+          <ul class="ans-meanings" id="rv-meanings"></ul>
+          <div class="ans-syn" id="rv-syn"></div>
+          <div class="ans-ex" id="rv-ex"></div>
+          <div class="ans-exzh" id="rv-exzh"></div>
+          <div class="ans-ctx" id="rv-ctx"></div>
+        </div>
+
+        <div class="review-actions">
+          <button class="btn big" id="rv-show">显示答案</button>
+          <button class="btn big ok" id="rv-know" hidden>认识 ✓</button>
+          <button class="btn big err" id="rv-unknown" hidden>还不熟 ✗</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <script src="wordbook.js"></script>
+  </body>
+</html>

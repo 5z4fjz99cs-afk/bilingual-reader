@@ -1,0 +1,86 @@
+/* 双语阅读助手 —— 页面内译文块样式
+ * 只在用户主动开启「整页对照」时注入 .dsb-tr
+ * 全部用 !important，避免被站点样式覆盖 */
+
+.dsb-tr {
+  display: block !important;
+  margin: 6px 0 3px 0 !important;
+  padding: 7px 12px !important;
+  border: 0 !important;
+  border-left: 3px solid #3b6cf6 !important;
+  border-radius: 0 7px 7px 0 !important;
+  background: #eef3ff !important;
+  color: #1f2430 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif !important;
+  font-size: 0.95em !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  text-indent: 0 !important;
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+  box-shadow: none !important;
+  float: none !important;
+  position: static !important;
+  width: auto !important;
+  max-width: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* 表格单元格内的译文 */
+td > .dsb-tr,
+th > .dsb-tr {
+  margin-top: 5px !important;
+  font-size: 0.88em !important;
+  background: #f2f6ff !important;
+  border-left-width: 2px !important;
+}
+
+/* 标题下的译文稍作区分 */
+h1 + .dsb-tr,
+h2 + .dsb-tr,
+h3 + .dsb-tr,
+h4 + .dsb-tr,
+h5 + .dsb-tr,
+h6 + .dsb-tr {
+  margin-top: 4px !important;
+  font-size: 0.88em !important;
+  background: #eef3ff !important;
+}
+
+/* 深色模式 */
+@media (prefers-color-scheme: dark) {
+  .dsb-tr {
+    background: #24304d !important;
+    color: #dfe6f5 !important;
+    border-left-color: #6b96ff !important;
+  }
+  td > .dsb-tr,
+  th > .dsb-tr {
+    background: #202a41 !important;
+  }
+  h1 + .dsb-tr,
+  h2 + .dsb-tr,
+  h3 + .dsb-tr,
+  h4 + .dsb-tr,
+  h5 + .dsb-tr,
+  h6 + .dsb-tr {
+    background: #24304d !important;
+  }
+}
+
+/* 打印时保留对照，去掉底色 */
+@media print {
+  .dsb-tr {
+    background: transparent !important;
+    border-left-color: #999 !important;
+    color: #000 !important;
+  }
+}
